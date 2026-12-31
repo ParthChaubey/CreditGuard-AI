@@ -23,6 +23,26 @@ CreditGuard AI includes data preparation, model comparison, probability calibrat
 - Separate fairness-oriented model excluding X2.
 - Group-level fairness metrics and bootstrap confidence intervals.
 
+## Project Screenshots
+
+### CreditGuard AI Dashboard
+
+![CreditGuard AI Dashboard](assets/Dashboard.png)
+
+### Model Evaluation
+
+**Confusion Matrix**
+
+![Confusion Matrix](assets/confusion_matrix.png)
+
+**ROC Curve**
+
+![ROC Curve](assets/roc_curve.png)
+
+**Calibration Curve**
+
+![Calibration Curve](assets/calibration_curve.png)
+
 ## Project structure
 
 ```text
