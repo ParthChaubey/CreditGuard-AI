@@ -1,0 +1,77 @@
+{
+    "bootstrap_repetitions": 2000,
+    "confidence_level": 0.95,
+    "resampling_method": "Stratified bootstrap by group and actual outcome",
+    "original_model_with_X2": {
+        "group_confidence_intervals": {
+            "1": {
+                "tpr": {
+                    "lower_95_percent": 0.4973637961335677,
+                    "upper_95_percent": 0.5782073813708261
+                },
+                "fpr": {
+                    "lower_95_percent": 0.13953488372093023,
+                    "upper_95_percent": 0.17186613726602382
+                }
+            },
+            "2": {
+                "tpr": {
+                    "lower_95_percent": 0.4940554821664465,
+                    "upper_95_percent": 0.5640686922060766
+                },
+                "fpr": {
+                    "lower_95_percent": 0.10674931129476584,
+                    "upper_95_percent": 0.13016528925619836
+                }
+            }
+        },
+        "gap_confidence_intervals": {
+            "tpr_gap_group1_minus_group2": {
+                "observed": 0.008062999584429353,
+                "lower_95_percent": -0.04384462068148951,
+                "upper_95_percent": 0.062141338137546895
+            },
+            "fpr_gap_group1_minus_group2": {
+                "observed": 0.03730395534783716,
+                "lower_95_percent": 0.015951524605098053,
+                "upper_95_percent": 0.05715622065287536
+            }
+        }
+    },
+    "fairness_model_without_X2": {
+        "group_confidence_intervals": {
+            "1": {
+                "tpr": {
+                    "lower_95_percent": 0.5026362038664324,
+                    "upper_95_percent": 0.5834797891036907
+                },
+                "fpr": {
+                    "lower_95_percent": 0.1412365286443562,
+                    "upper_95_percent": 0.17526942711287577
+                }
+            },
+            "2": {
+                "tpr": {
+                    "lower_95_percent": 0.5217965653896962,
+                    "upper_95_percent": 0.5918097754293263
+                },
+                "fpr": {
+                    "lower_95_percent": 0.11604683195592287,
+                    "upper_95_percent": 0.13946280991735538
+                }
+            }
+        },
+        "gap_confidence_intervals": {
+            "tpr_gap_group1_minus_group2": {
+                "observed": -0.01440567590595565,
+                "lower_95_percent": -0.0666706521209194,
+                "upper_95_percent": 0.0405356102272172
+            },
+            "fpr_gap_group1_minus_group2": {
+                "observed": 0.030619647201661326,
+                "lower_95_percent": 0.00934543313816764,
+                "upper_95_percent": 0.05120264126074856
+            }
+        }
+    }
+}

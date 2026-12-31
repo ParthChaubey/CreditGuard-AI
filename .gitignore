@@ -1,0 +1,49 @@
+# Python virtual environments
+.venv/
+.venv311/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Operating system files
+.DS_Store
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Trained model binaries
+models/*.joblib
+models_fairness/*.joblib
+
+# Dataset files
+data/*
+!data/.gitkeep
+
+# Generated report images
+reports/*.png
+reports_fairness/*.png
+
+# Duplicate ZIP archives
+*.zip
+
+# Temporary development backup
+input_section.txt
+
+# Local prediction history database
+creditguard.db
+
+# Old Streamlit application backups
+app/streamlit_app_backup.py
+app/streamlit_app_old.py
+app/streamlit_app_v2_backup.py
+app/streamlit_app_v3_backup.py
+
+# Old training script backups
+src/train_before_reporting_fix.py
+src/train_preprocessing_corrected_backup.py
+
+# Historical reports
+reports/*before_categorical_fix*
+reports/*calibrated_backup*
+reports_fairness/*before_categorical_fix*

@@ -1,0 +1,1234 @@
+{
+    "best_model": "HistGradientBoosting",
+    "best_threshold": 0.28725386359936567,
+    "selection_metric": "validation_roc_auc",
+    "test_metrics": {
+        "model": "HistGradientBoosting",
+        "roc_auc": 0.7731037149576583,
+        "average_precision": 0.5557382896425997,
+        "precision": 0.530478955007257,
+        "recall": 0.5512820512820513,
+        "f1": 0.540680473372781,
+        "brier_score": 0.13590547693725624,
+        "true_positives": 731,
+        "true_negatives": 4020,
+        "false_positives": 647,
+        "false_negatives": 595,
+        "threshold": 0.28725386359936567
+    },
+    "group_fairness": {
+        "1": {
+            "sample_count": 2332,
+            "true_positives": 309,
+            "true_negatives": 1485,
+            "false_positives": 278,
+            "false_negatives": 260,
+            "true_positive_rate": 0.5430579964850615,
+            "false_positive_rate": 0.15768576290414066,
+            "false_negative_rate": 0.45694200351493847,
+            "selection_rate": 0.25171526586620924
+        },
+        "2": {
+            "sample_count": 3661,
+            "true_positives": 422,
+            "true_negatives": 2535,
+            "false_positives": 369,
+            "false_negatives": 335,
+            "true_positive_rate": 0.5574636723910171,
+            "false_positive_rate": 0.12706611570247933,
+            "false_negative_rate": 0.4425363276089828,
+            "selection_rate": 0.21606118546845124
+        }
+    },
+    "results": [
+        {
+            "model": "Random Forest",
+            "roc_auc": 0.7813258167403039,
+            "average_precision": 0.5604636390732693,
+            "precision": 0.4880239520958084,
+            "recall": 0.6146304675716441,
+            "f1": 0.5440587449933244,
+            "true_positives": 815,
+            "true_negatives": 3812,
+            "false_positives": 855,
+            "false_negatives": 511,
+            "threshold": 0.4349958158419255,
+            "evaluation_split": "validation"
+        },
+        {
+            "model": "Extra Trees",
+            "roc_auc": 0.7811682649687918,
+            "average_precision": 0.5547418387764518,
+            "precision": 0.5326704545454546,
+            "recall": 0.5656108597285068,
+            "f1": 0.548646671543526,
+            "true_positives": 750,
+            "true_negatives": 4009,
+            "false_positives": 658,
+            "false_negatives": 576,
+            "threshold": 0.5091751666871022,
+            "evaluation_split": "validation"
+        },
+        {
+            "model": "HistGradientBoosting",
+            "roc_auc": 0.7731037149576583,
+            "average_precision": 0.5557382896425997,
+            "precision": 0.530478955007257,
+            "recall": 0.5512820512820513,
+            "f1": 0.540680473372781,
+            "brier_score": 0.13590547693725624,
+            "true_positives": 731,
+            "true_negatives": 4020,
+            "false_positives": 647,
+            "false_negatives": 595,
+            "threshold": 0.28725386359936567,
+            "evaluation_split": "test"
+        },
+        {
+            "model": "Logistic Regression",
+            "roc_auc": 0.7165578185914969,
+            "average_precision": 0.5030712345872361,
+            "precision": 0.5464813205907906,
+            "recall": 0.47435897435897434,
+            "f1": 0.5078724263221639,
+            "true_positives": 629,
+            "true_negatives": 4145,
+            "false_positives": 522,
+            "false_negatives": 697,
+            "threshold": 0.5801775177522104,
+            "evaluation_split": "validation"
+        }
+    ],
+    "feature_importance": [
+        {
+            "feature": "X6",
+            "importance": 0.08288226665128325
+        },
+        {
+            "feature": "X1",
+            "importance": 0.01597198454796873
+        },
+        {
+            "feature": "X12",
+            "importance": 0.011960991150923039
+        },
+        {
+            "feature": "X7",
+            "importance": 0.006730983339587038
+        },
+        {
+            "feature": "X10",
+            "importance": 0.0059139764095714085
+        },
+        {
+            "feature": "X11",
+            "importance": 0.0034773534275671647
+        },
+        {
+            "feature": "X8",
+            "importance": 0.003334748875403615
+        },
+        {
+            "feature": "X19",
+            "importance": 0.003170377940037339
+        },
+        {
+            "feature": "X9",
+            "importance": 0.0028314396418356756
+        },
+        {
+            "feature": "X20",
+            "importance": 0.0024816423907666474
+        },
+        {
+            "feature": "X13",
+            "importance": 0.0018852402591800655
+        },
+        {
+            "feature": "X4",
+            "importance": 0.0014428025664619203
+        },
+        {
+            "feature": "X18",
+            "importance": 0.0011478979685032975
+        },
+        {
+            "feature": "X3",
+            "importance": 0.00095785013416958
+        },
+        {
+            "feature": "X15",
+            "importance": 0.000871737991565702
+        },
+        {
+            "feature": "X17",
+            "importance": 0.0002395918067908731
+        },
+        {
+            "feature": "X14",
+            "importance": 0.00016050889706979986
+        },
+        {
+            "feature": "X21",
+            "importance": 0.0001209351238971923
+        },
+        {
+            "feature": "X22",
+            "importance": 6.40710537484157e-05
+        },
+        {
+            "feature": "X5",
+            "importance": 3.858806465353304e-05
+        },
+        {
+            "feature": "X16",
+            "importance": -0.0004987200332489561
+        },
+        {
+            "feature": "X23",
+            "importance": -0.0005476984352441372
+        }
+    ],
+    "shap_global_importance": [
+        {
+            "feature": "X6",
+            "importance": 0.04281717442046869
+        },
+        {
+            "feature": "X1",
+            "importance": 0.025928385468608935
+        },
+        {
+            "feature": "X12",
+            "importance": 0.020699206791450542
+        },
+        {
+            "feature": "X19",
+            "importance": 0.015531869071706164
+        },
+        {
+            "feature": "X18",
+            "importance": 0.010552528277120731
+        },
+        {
+            "feature": "X20",
+            "importance": 0.010516477720954112
+        },
+        {
+            "feature": "X21",
+            "importance": 0.007524088709777545
+        },
+        {
+            "feature": "X13",
+            "importance": 0.006145598760712648
+        },
+        {
+            "feature": "X15",
+            "importance": 0.005454346435131365
+        },
+        {
+            "feature": "X23",
+            "importance": 0.005032790165897605
+        },
+        {
+            "feature": "X8",
+            "importance": 0.0033146035901264323
+        },
+        {
+            "feature": "X14",
+            "importance": 0.0029551969115163435
+        },
+        {
+            "feature": "X22",
+            "importance": 0.0026697355605932956
+        },
+        {
+            "feature": "X10",
+            "importance": 0.0009868593680204137
+        },
+        {
+            "feature": "X9",
+            "importance": 0.0009573726481231701
+        },
+        {
+            "feature": "X5",
+            "importance": 0.0008852438421386874
+        },
+        {
+            "feature": "X11",
+            "importance": 0.0008090688477020264
+        },
+        {
+            "feature": "X7",
+            "importance": 0.0004046568429614865
+        },
+        {
+            "feature": "X17",
+            "importance": 0.0001390990482417966
+        },
+        {
+            "feature": "X3",
+            "importance": 0.0
+        },
+        {
+            "feature": "X4",
+            "importance": 0.0
+        },
+        {
+            "feature": "X16",
+            "importance": 0.0
+        }
+    ],
+    "shap_examples": [
+        {
+            "applicant_number": 1,
+            "predicted_default_probability": 0.11702542550193995,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X19",
+                    "shap_value": -0.06134384089907275
+                },
+                {
+                    "feature": "X6",
+                    "shap_value": -0.049923932793958355
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": 0.03686722501633353
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0298181865610621
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.029511970783012893
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": -0.020233400433298767
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": -0.018041836634659796
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.013583943051867813
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.011958203824016736
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": -0.005784644161540425
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 2,
+            "predicted_default_probability": 0.05817213516999416,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X6",
+                    "shap_value": -0.04438124485982015
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": -0.02463259737745022
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": -0.00898777731512262
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.00880069412290413
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": -0.008751433477461178
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": -0.008366727567101597
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": -0.0072016830353169555
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": -0.0044649311887851395
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": -0.003215583689653909
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": -0.0008066294883025404
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 3,
+            "predicted_default_probability": 0.056558244544451686,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X6",
+                    "shap_value": -0.046986184096694236
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": -0.02276906074318076
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": -0.015418942338821913
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.009313366862618338
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": -0.007450316513645029
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": -0.0061311103852206995
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": -0.004408478673785146
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": -0.004378080272477409
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": -0.003073763888205558
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": -0.0012938889728118569
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 4,
+            "predicted_default_probability": 0.3174493483233861,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X12",
+                    "shap_value": 0.0745827403979839
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": 0.04394465579849137
+                },
+                {
+                    "feature": "X6",
+                    "shap_value": -0.029944673789679216
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": -0.02472527779025155
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": 0.021243306742720815
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": 0.01787137266463668
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": 0.016643973901664964
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": 0.011257972140449074
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": 0.0098997966420271
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": -0.0011059556765696413
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 5,
+            "predicted_default_probability": 0.06358412016767245,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X6",
+                    "shap_value": -0.044633045133573516
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": -0.02339397737429981
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.013799044554526794
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": -0.008065293381908487
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": -0.006422252018721204
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": -0.005067099603558844
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": -0.003742961270833874
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": -0.003415858032875682
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": -0.00286564995564318
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": -0.0027921357982987802
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 6,
+            "predicted_default_probability": 0.15797825391576134,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X1",
+                    "shap_value": 0.04583737208714858
+                },
+                {
+                    "feature": "X6",
+                    "shap_value": -0.043267529942629245
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": -0.011020690787741202
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": -0.010333912259888861
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": 0.00997100149431314
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": -0.0050944100651212545
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0049965654107449985
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": -0.004790100205200016
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": -0.00371826778710269
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": -0.00238321132067473
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 7,
+            "predicted_default_probability": 0.20849650167247963,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X1",
+                    "shap_value": 0.0468724639993201
+                },
+                {
+                    "feature": "X6",
+                    "shap_value": -0.04148343313264198
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": 0.019504641802260646
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": 0.016378468368360655
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": 0.012507880145329189
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": 0.010820364532356791
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.010686685187562491
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": -0.010584992398934805
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": -0.008935973148459057
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": -0.0036776705994620434
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 8,
+            "predicted_default_probability": 0.13330397165246632,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X6",
+                    "shap_value": -0.03588641076357503
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": 0.035719017404569925
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.03194401682411358
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.018981696029975792
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": -0.01426304090069006
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": -0.014172668616158353
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": -0.009579872863743065
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": -0.0077737567727135725
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": -0.007770445716731071
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": -0.003712608204542855
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 9,
+            "predicted_default_probability": 0.10858038984511653,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X6",
+                    "shap_value": -0.043840160755721384
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": -0.01561181191773276
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": 0.011296205227300108
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.008162310694034223
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": -0.007083600037186127
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": -0.005508218241266499
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": 0.004218764570811672
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": -0.0036589535605281603
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": -0.0031194827170797357
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.002268520678641005
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": 0.0
+                }
+            ]
+        },
+        {
+            "applicant_number": 10,
+            "predicted_default_probability": 0.15938872778377564,
+            "base_value": 0.17778143729191262,
+            "contributions": [
+                {
+                    "feature": "X6",
+                    "shap_value": -0.04782512893639374
+                },
+                {
+                    "feature": "X1",
+                    "shap_value": 0.04743605830573265
+                },
+                {
+                    "feature": "X19",
+                    "shap_value": 0.014612139911816497
+                },
+                {
+                    "feature": "X21",
+                    "shap_value": -0.012154781906723523
+                },
+                {
+                    "feature": "X8",
+                    "shap_value": -0.006273232488900891
+                },
+                {
+                    "feature": "X20",
+                    "shap_value": -0.005193062804386573
+                },
+                {
+                    "feature": "X10",
+                    "shap_value": -0.0031503456765230803
+                },
+                {
+                    "feature": "X14",
+                    "shap_value": -0.0027900083214002216
+                },
+                {
+                    "feature": "X7",
+                    "shap_value": -0.0016633571089401354
+                },
+                {
+                    "feature": "X17",
+                    "shap_value": -0.001390990482417966
+                },
+                {
+                    "feature": "X3",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X4",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X5",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X9",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X11",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X12",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X13",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X15",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X16",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X18",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X22",
+                    "shap_value": 0.0
+                },
+                {
+                    "feature": "X23",
+                    "shap_value": 0.0
+                }
+            ]
+        }
+    ]
+}

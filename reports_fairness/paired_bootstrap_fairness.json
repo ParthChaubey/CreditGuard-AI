@@ -1,0 +1,40 @@
+{
+    "bootstrap_repetitions": 2000,
+    "confidence_level": 0.95,
+    "random_state": 42,
+    "resampling_method": "Paired stratified bootstrap by group and actual outcome. The same sampled test observations are used for both models.",
+    "thresholds": {
+        "original_model_with_X2": 0.29576258119351156,
+        "fairness_model_without_X2": 0.28725386359936567
+    },
+    "observed_gaps": {
+        "tpr_gap_original": 0.008062999584429353,
+        "tpr_gap_without_X2": -0.01440567590595565,
+        "fpr_gap_original": 0.03730395534783716,
+        "fpr_gap_without_X2": 0.030619647201661326
+    },
+    "difference_in_gaps": {
+        "tpr_gap_difference_without_X2_minus_original": {
+            "observed": -0.022468675490385004,
+            "lower_95_percent": -0.036988401167312536,
+            "upper_95_percent": -0.008822170578989819
+        },
+        "fpr_gap_difference_without_X2_minus_original": {
+            "observed": -0.006684308146175835,
+            "lower_95_percent": -0.012297353465558464,
+            "upper_95_percent": -0.0013162746945555165
+        }
+    },
+    "absolute_gap_reduction": {
+        "tpr_absolute_gap_reduction": {
+            "observed": -0.006342676321526297,
+            "lower_95_percent": -0.03258863379402088,
+            "upper_95_percent": 0.03171570323146822
+        },
+        "fpr_absolute_gap_reduction": {
+            "observed": 0.006684308146175835,
+            "lower_95_percent": 0.0013162746945555165,
+            "upper_95_percent": 0.012297353465558452
+        }
+    }
+}

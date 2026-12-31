@@ -1,0 +1,50 @@
+{
+    "original_model_with_X2": {
+        "1": {
+            "sample_count": 2332,
+            "true_positives": 306,
+            "true_negatives": 1489,
+            "false_positives": 274,
+            "false_negatives": 263,
+            "true_positive_rate": 0.5377855887521968,
+            "false_positive_rate": 0.15541690300623937,
+            "false_negative_rate": 0.46221441124780316,
+            "selection_rate": 0.24871355060034306
+        },
+        "2": {
+            "sample_count": 3661,
+            "true_positives": 401,
+            "true_negatives": 2561,
+            "false_positives": 343,
+            "false_negatives": 356,
+            "true_positive_rate": 0.5297225891677675,
+            "false_positive_rate": 0.1181129476584022,
+            "false_negative_rate": 0.4702774108322325,
+            "selection_rate": 0.2032231630701994
+        }
+    },
+    "fairness_model_without_X2": {
+        "1": {
+            "sample_count": 2332,
+            "true_positives": 309,
+            "true_negatives": 1485,
+            "false_positives": 278,
+            "false_negatives": 260,
+            "true_positive_rate": 0.5430579964850615,
+            "false_positive_rate": 0.15768576290414066,
+            "false_negative_rate": 0.45694200351493847,
+            "selection_rate": 0.25171526586620924
+        },
+        "2": {
+            "sample_count": 3661,
+            "true_positives": 422,
+            "true_negatives": 2535,
+            "false_positives": 369,
+            "false_negatives": 335,
+            "true_positive_rate": 0.5574636723910171,
+            "false_positive_rate": 0.12706611570247933,
+            "false_negative_rate": 0.4425363276089828,
+            "selection_rate": 0.21606118546845124
+        }
+    }
+}

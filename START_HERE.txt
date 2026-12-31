@@ -1,0 +1,19 @@
+CREDITGUARD AI - START HERE
+
+1. Install Python 3.11 and VS Code.
+2. Extract the CreditGuard AI project folder.
+3. Open the project folder in VS Code.
+4. Open Terminal > New Terminal.
+5. Follow README.md, section "Installation and setup".
+
+Important:
+- Create and activate the virtual environment.
+- Install dependencies using requirements.txt.
+- Run the dataset download and cleaning scripts.
+- Follow the README instructions in order.
+- Run each terminal command separately.
+
+Project purpose:
+An educational machine-learning project for credit default risk prediction, explainability and fairness analysis.
+
+This is not a production-ready credit-scoring system.

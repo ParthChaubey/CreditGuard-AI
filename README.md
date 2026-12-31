@@ -1,0 +1,215 @@
+# CreditGuard AI — Credit Default Risk Prediction
+
+An end-to-end educational machine-learning project for estimating credit default risk using the UCI Default of Credit Card Clients dataset.
+
+CreditGuard AI includes data preparation, model comparison, probability calibration, threshold analysis, explainable AI, fairness evaluation and an interactive Streamlit dashboard.
+
+> **Responsible-use disclaimer:** This is an educational research prototype, not a validated credit-scoring product. It must not be used for actual lending, credit eligibility, pricing, collections or other consequential decisions. The underlying dataset describes credit-card clients in Taiwan in 2005 and is not representative of current Indian borrowers.
+
+## Features
+
+- Automated UCI dataset download.
+- Data cleaning and duplicate removal.
+- Numerical and categorical preprocessing.
+- Comparison of multiple machine-learning classifiers.
+- Probability calibration using sigmoid calibration.
+- Decision-threshold selection using validation data.
+- Evaluation using ROC-AUC, average precision, precision, recall, F1 and Brier score.
+- SHAP-based local and global explanations.
+- Permutation feature importance.
+- Confusion matrix, ROC and calibration visualizations.
+- SQLite-based prediction history.
+- PDF prediction reports.
+- Separate fairness-oriented model excluding X2.
+- Group-level fairness metrics and bootstrap confidence intervals.
+
+## Project structure
+
+```text
+CreditGuard-AI/
+├── app/
+│   ├── database.py
+│   └── streamlit_app.py
+├── data/
+│   └── .gitkeep
+├── models/
+│   ├── .gitkeep
+│   └── shap_background.csv
+├── models_fairness/
+│   └── shap_background.csv
+├── reports/
+│   ├── metrics.json
+│   ├── classification_report.txt
+│   └── evaluation plots
+├── reports_fairness/
+│   ├── metrics.json
+│   ├── group_fairness_comparison.json
+│   ├── bootstrap_confidence_intervals.json
+│   ├── paired_bootstrap_fairness.json
+│   └── threshold_analysis.json
+├── src/
+│   ├── data.py
+│   ├── clean_data.py
+│   ├── train.py
+│   ├── train_fairness.py
+│   ├── compare_fairness.py
+│   ├── bootstrap_fairness.py
+│   ├── paired_bootstrap_fairness.py
+│   └── threshold_analysis.py
+├── requirements.txt
+├── START_HERE.txt
+└── README.md
+```
+
+Trained model binaries and downloaded dataset files are generated locally and are not included in the Git repository.
+
+## Installation and setup
+
+### Requirements
+
+- Windows 10 or 11
+- Python 3.11 or 3.12
+- Git
+- VS Code (recommended)
+
+### 1. Create a virtual environment
+
+Open the project directory in VS Code and run:
+
+```powershell
+py -3.11 -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+If PowerShell blocks activation:
+
+```powershell
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.venv\Scripts\Activate.ps1
+```
+
+### 2. Install dependencies
+
+```powershell
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+### 3. Download the dataset
+
+```powershell
+python -m src.data
+```
+
+### 4. Clean the dataset
+
+```powershell
+python -m src.clean_data
+```
+
+This removes exact duplicate rows and creates the cleaned dataset.
+
+### 5. Train the primary model
+
+```powershell
+python -m src.train
+```
+
+This trains and compares candidate classifiers, selects the best candidate using validation ROC-AUC, calibrates probabilities and evaluates the final model on the held-out test set.
+
+### 6. Train the fairness-oriented model
+
+```powershell
+python -m src.train_fairness
+```
+
+This trains a separate model excluding X2 from its input features.
+
+### 7. Launch the dashboard
+
+```powershell
+python -m streamlit run app/streamlit_app.py
+```
+
+Open the local URL displayed in the terminal, usually:
+
+`http://localhost:8501`
+
+## Dataset
+
+**Default of Credit Card Clients Dataset**
+
+Yeh, I-C. (2009). *Default of Credit Card Clients*. UCI Machine Learning Repository.
+
+- Dataset ID: 350
+- Records: 30,000
+- Explanatory features: 23
+- Target: Default payment next month
+
+Dataset DOI: https://doi.org/10.24432/C55S3H
+
+Dataset page: https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
+
+## Machine-learning methodology
+
+### Data preparation
+
+- Remove the ID field from model inputs.
+- Remove exact duplicate records.
+- Use stratified training, validation and test partitions.
+- Fit preprocessing transformations on training data.
+- Median imputation and standardization for numerical variables.
+- Most-frequent imputation and one-hot encoding for categorical variables.
+
+### Model comparison
+
+The candidate classifiers include:
+
+- Logistic Regression
+- Random Forest
+- Extra Trees
+- HistGradientBoosting
+
+The selected model is determined using validation ROC-AUC.
+
+### Calibration and threshold selection
+
+The selected classifier uses sigmoid probability calibration with five-fold cross-validation on the training data.
+
+The decision threshold is selected using validation predictions. Final test metrics are then calculated using the selected threshold.
+
+### Explainable AI
+
+The project uses:
+
+- SHAP KernelExplainer for local explanations.
+- SHAP feature importance for global interpretation.
+- Permutation importance for additional feature-importance analysis.
+
+### Fairness evaluation
+
+A separate model excludes X2, the sex feature, from its input variables.
+
+The project compares group-level true-positive rates, false-positive rates, false-negative rates and selection rates. Bootstrap methods are used to estimate uncertainty in fairness comparisons.
+
+Removing a sensitive feature does not guarantee fairness because other features may act as proxies.
+
+## Limitations
+
+1. The dataset is historical and geographically limited to Taiwan.
+2. The model is not validated on contemporary Indian credit applicants.
+3. Predictive performance does not establish suitability for real lending decisions.
+4. The model may produce false positives and false negatives.
+5. Removing a sensitive attribute does not eliminate proxy discrimination.
+6. Fairness results depend on the chosen metrics, thresholds and evaluation population.
+7. Independent external validation and regulatory assessment would be necessary before any consequential application.
+
+## Reproducibility
+
+The raw and cleaned datasets, trained models and generated reports are produced locally through the documented scripts.
+
+The repository excludes large model binaries, virtual environments, local prediction databases and downloaded dataset files.
+
+## Project status
+
+CreditGuard AI is an educational machine-learning and explainability project. Its purpose is to demonstrate an end-to-end predictive modelling workflow, not to provide production-ready credit decisions.
