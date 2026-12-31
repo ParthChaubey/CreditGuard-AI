@@ -81,6 +81,30 @@ Four classifiers were compared using validation ROC-AUC:
 
 HistGradientBoosting was selected as the final model and evaluated once on the held-out test set.
 
+## Fairness Analysis
+
+A separate fairness-oriented model was trained without feature X2. Its performance and group-level fairness metrics were compared against the original model.
+
+### Paired Bootstrap Comparison
+
+- Bootstrap repetitions: 2,000
+- Confidence level: 95%
+- Resampling: Paired stratified bootstrap by group and actual outcome.
+- Both models were evaluated on the same sampled test observations.
+
+| Fairness Measure | Absolute Gap Reduction | 95% Confidence Interval |
+|---|---:|---:|
+| True Positive Rate (TPR) | -0.63 percentage points | -3.26 to +3.17 pp |
+| False Positive Rate (FPR) | +0.67 percentage points | +0.13 to +1.23 pp |
+
+### Interpretation
+
+- The absolute FPR disparity decreased by approximately 0.67 percentage points. Its confidence interval excludes zero.
+- The absolute TPR disparity reduction was not statistically clear because its confidence interval includes zero.
+- Removing X2 therefore showed evidence of reduced FPR disparity, but did not establish an overall improvement in fairness.
+
+**Methodological limitation:** The two models use separately selected decision thresholds. This comparison evaluates the complete model systems and does not isolate the causal effect of removing X2. The confidence intervals are conditional on the fitted models and selected thresholds.
+
 ## Project structure
 
 ```text
