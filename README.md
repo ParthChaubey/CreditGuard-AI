@@ -43,6 +43,44 @@ CreditGuard AI includes data preparation, model comparison, probability calibrat
 
 ![Calibration Curve](assets/calibration_curve.png)
 
+## Model Performance
+
+### Selected Model: HistGradientBoosting
+
+The model was selected based on validation ROC-AUC and evaluated on a separate test set.
+
+| Metric | Test Result |
+|---|---:|
+| ROC-AUC | 0.7736 |
+| Average Precision | 0.5539 |
+| Precision | 53.40% |
+| Recall | 53.32% |
+| F1-score | 0.5336 |
+| Brier Score | 0.1360 |
+| Decision Threshold | 0.2958 |
+
+### Confusion Matrix Results
+
+| Metric | Count |
+|---|---:|
+| True Positives | 707 |
+| True Negatives | 4,050 |
+| False Positives | 617 |
+| False Negatives | 619 |
+
+### Model Selection
+
+Four classifiers were compared using validation ROC-AUC:
+
+| Model | Validation ROC-AUC |
+|---|---:|
+| Logistic Regression | 0.7179 |
+| Random Forest | 0.7822 |
+| Extra Trees | 0.7809 |
+| **HistGradientBoosting** | **0.7842** |
+
+HistGradientBoosting was selected as the final model and evaluated once on the held-out test set.
+
 ## Project structure
 
 ```text
