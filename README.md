@@ -150,7 +150,7 @@ Trained model binaries and downloaded dataset files are generated locally and ar
 ### Requirements
 
 - Windows 10 or 11
-- Python 3.11 or 3.12
+- Python 3.11
 - Git
 - VS Code (recommended)
 
