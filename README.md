@@ -147,6 +147,16 @@ Trained model binaries and downloaded dataset files are generated locally and ar
 
 ## Installation and setup
 
+### 1. Clone the repository
+
+Open PowerShell and run:
+
+```powershell
+git clone https://github.com/ParthChaubey/CreditGuard-AI.git
+cd CreditGuard-AI
+```
+Open the cloned CreditGuard-AI folder in VS Code.
+
 ### Requirements
 
 - Windows 10 or 11
@@ -154,7 +164,7 @@ Trained model binaries and downloaded dataset files are generated locally and ar
 - Git
 - VS Code (recommended)
 
-### 1. Create a virtual environment
+### 2. Create a virtual environment
 
 Open the project directory in VS Code and run:
 
@@ -170,20 +180,20 @@ Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
 .venv\Scripts\Activate.ps1
 ```
 
-### 2. Install dependencies
+### 3. Install dependencies
 
 ```powershell
 python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### 3. Download the dataset
+### 4. Download the dataset
 
 ```powershell
 python -m src.data
 ```
 
-### 4. Clean the dataset
+### 5. Clean the dataset
 
 ```powershell
 python -m src.clean_data
@@ -191,7 +201,7 @@ python -m src.clean_data
 
 This removes exact duplicate rows and creates the cleaned dataset.
 
-### 5. Train the primary model
+### 6. Train the primary model
 
 ```powershell
 python -m src.train
@@ -199,7 +209,7 @@ python -m src.train
 
 This trains and compares candidate classifiers, selects the best candidate using validation ROC-AUC, calibrates probabilities and evaluates the final model on the held-out test set.
 
-### 6. Train the fairness-oriented model
+### 7. Train the fairness-oriented model
 
 ```powershell
 python -m src.train_fairness
@@ -207,7 +217,7 @@ python -m src.train_fairness
 
 This trains a separate model excluding X2 from its input features.
 
-### 7. Launch the dashboard
+### 8. Launch the dashboard
 
 ```powershell
 python -m streamlit run app/streamlit_app.py
