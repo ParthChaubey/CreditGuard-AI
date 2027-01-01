@@ -47,3 +47,7 @@ src/train_preprocessing_corrected_backup.py
 reports/*before_categorical_fix*
 reports/*calibrated_backup*
 reports_fairness/*before_categorical_fix*
+
+# Generated model evaluation metrics
+reports/metrics.json
+reports_fairness/metrics.json
